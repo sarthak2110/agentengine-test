@@ -1,7 +1,22 @@
-__pycache__
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# Environments
+.venv*/
+venv/
+
+# Distribution / Build
 dist/
-!.env.example
-.DS_Store
-*.log
+build/
+
+# Secrets and Local Config
 service-account-key.json
-.venv*
+
+# Keep the template public
+!.env.example
+
+# OS and Editor files
+.DS_Store
+.vscode/
+*.log
