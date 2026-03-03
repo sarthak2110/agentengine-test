@@ -1,0 +1,7 @@
+__pycache__
+dist/
+!.env.example
+.DS_Store
+*.log
+service-account-key.json
+.venv
